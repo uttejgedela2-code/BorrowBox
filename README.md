@@ -1,4 +1,4 @@
-# BorrowBox – Neighbourhood Resource Sharing Platform
+﻿# BorrowBox â€“ Neighbourhood Resource Sharing Platform
 
 BorrowBox is a full-stack neighbourhood resource-sharing platform built using the MERN stack. It allows people to list items they rarely use and borrow items from others in their community.
 
@@ -147,43 +147,43 @@ Errors are handled centrally through error-handling middleware.
 
 ```text
 BorrowBox/
-│
-├── BorrowBox-Backend/
-│   └── backend/
-│       ├── src/
-│       │   ├── config/
-│       │   ├── models/
-│       │   ├── controllers/
-│       │   ├── services/
-│       │   ├── routes/
-│       │   ├── middleware/
-│       │   ├── validators/
-│       │   ├── utils/
-│       │   ├── app.js
-│       │   └── server.js
-│       │
-│       ├── tests/
-│       ├── docs/
-│       ├── postman/
-│       ├── .env.example
-│       └── package.json
-│
-├── BorrowBox-Frontend/
-│   └── frontend/
-│       ├── public/
-│       ├── src/
-│       │   ├── components/
-│       │   ├── pages/
-│       │   ├── services/
-│       │   ├── context/
-│       │   ├── hooks/
-│       │   └── utils/
-│       ├── .env.example
-│       └── package.json
-│
-├── .gitignore
-├── README.md
-└── CODE0_USAGE.md
+â”‚
+â”œâ”€â”€ BorrowBox-Backend/
+â”‚   â””â”€â”€ backend/
+â”‚       â”œâ”€â”€ src/
+â”‚       â”‚   â”œâ”€â”€ config/
+â”‚       â”‚   â”œâ”€â”€ models/
+â”‚       â”‚   â”œâ”€â”€ controllers/
+â”‚       â”‚   â”œâ”€â”€ services/
+â”‚       â”‚   â”œâ”€â”€ routes/
+â”‚       â”‚   â”œâ”€â”€ middleware/
+â”‚       â”‚   â”œâ”€â”€ validators/
+â”‚       â”‚   â”œâ”€â”€ utils/
+â”‚       â”‚   â”œâ”€â”€ app.js
+â”‚       â”‚   â””â”€â”€ server.js
+â”‚       â”‚
+â”‚       â”œâ”€â”€ tests/
+â”‚       â”œâ”€â”€ docs/
+â”‚       â”œâ”€â”€ postman/
+â”‚       â”œâ”€â”€ .env.example
+â”‚       â””â”€â”€ package.json
+â”‚
+â”œâ”€â”€ BorrowBox-Frontend/
+â”‚   â””â”€â”€ frontend/
+â”‚       â”œâ”€â”€ public/
+â”‚       â”œâ”€â”€ src/
+â”‚       â”‚   â”œâ”€â”€ components/
+â”‚       â”‚   â”œâ”€â”€ pages/
+â”‚       â”‚   â”œâ”€â”€ services/
+â”‚       â”‚   â”œâ”€â”€ context/
+â”‚       â”‚   â”œâ”€â”€ hooks/
+â”‚       â”‚   â””â”€â”€ utils/
+â”‚       â”œâ”€â”€ .env.example
+â”‚       â””â”€â”€ package.json
+â”‚
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â””â”€â”€ CODE0_USAGE.md
 ```
 
 ## 6. Database Design
@@ -400,8 +400,8 @@ Use the corresponding `.env.example` files as templates.
 Replace the placeholder with the actual public GitHub repository URL after creating the repository.
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd YOUR_REPOSITORY_FOLDER
+git clone https://github.com/uttejgedela2-code/BorrowBox.git
+cd BorrowBox
 ```
 
 ### Step 2: Configure and install backend dependencies
@@ -587,4 +587,4 @@ The core BorrowBox application has been implemented and tested locally.
 
 ---
 
-**BorrowBox – Share more. Buy less. Build a stronger neighbourhood.**
+**BorrowBox â€“ Share more. Buy less. Build a stronger neighbourhood.**
