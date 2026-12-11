@@ -22,7 +22,27 @@ Developed as a Software Developer Intern assessment project for Frigga Cloud.
 
 The live application provides an interactive demonstration of the implemented lending and borrowing workflows.
 
-## 2. Problem Statement
+---
+
+## 2. Application Demo
+
+### Watch BorrowBox in Action
+
+**Explore how BorrowBox works through a complete application walkthrough.**
+
+<blockquote>
+
+🎥 **BorrowBox – Working Demo Video**
+
+[▶ Watch the BorrowBox Application Demo](https://drive.google.com/file/d/1V0pyJdYnK7H7VT8N74G5rtKSgjKnnBSz/view?usp=sharing)
+
+</blockquote>
+
+The demonstration showcases the application's user interface and key workflows, including authentication, item listings, borrowing requests, owner approvals, return tracking, and reviews.
+
+---
+
+## 3. Problem Statement
 
 Many households own tools and equipment that are used only occasionally. Purchasing these items can be expensive and unnecessary when someone nearby may already own them.
 
@@ -36,7 +56,7 @@ BorrowBox addresses these problems through a centralized platform that supports:
 - Borrowing and return tracking.
 - Reviews and user reputation.
 
-## 3. Key Features
+## 4. Key Features
 
 ### Authentication and Authorization
 
@@ -88,7 +108,7 @@ BorrowBox addresses these problems through a centralized platform that supports:
 - Loading, error, and empty states.
 - Frontend form validation.
 
-## 4. Technology Stack
+## 5. Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -108,7 +128,7 @@ BorrowBox addresses these problems through a centralized platform that supports:
 | Frontend Hosting | Vercel |
 | Backend Hosting | Render |
 
-## 5. System Architecture
+## 6. System Architecture
 
 BorrowBox follows a layered monolithic backend architecture. The application is organized into separate layers to maintain clear responsibilities and improve readability, testing, and maintainability.
 
@@ -129,7 +149,8 @@ The request flow depends on the route. Incoming requests are matched to their ro
           |                   |
           v                   v
       Validators       Authentication
-          |              Middleware
+                          Middleware
+          |                   |
           +---------+---------+
                     |
                     v
@@ -233,7 +254,7 @@ BorrowBox/
 └── README.md
 ```
 
-## 6. Database Design
+## 7. Database Design
 
 BorrowBox uses MongoDB Atlas as its cloud database and Mongoose for schema definition and database operations.
 
@@ -296,7 +317,7 @@ Stores feedback after completed borrowings.
 
 The schemas also define indexes to support common lookups and enforce relevant uniqueness constraints.
 
-## 7. Borrowing Request Lifecycle
+## 8. Borrowing Request Lifecycle
 
 A borrowing request follows this lifecycle:
 
@@ -320,7 +341,7 @@ An approved request represents an active borrowing until the owner confirms the 
 
 Only approved requests are considered when checking date conflicts.
 
-## 8. API Documentation
+## 9. API Documentation
 
 **Local backend base URL:**
 
@@ -411,7 +432,7 @@ Error response:
 
 The API uses appropriate HTTP status codes, including 200, 201, 400, 401, 403, 404, 409, and 500.
 
-## 9. Environment Configuration
+## 10. Environment Configuration
 
 The application uses environment variables to keep configuration and sensitive credentials outside the source code.
 
@@ -438,7 +459,7 @@ VITE_API_URL=http://localhost:5000/api
 
 **Security:** Real environment files and credentials must never be committed to GitHub. The repository's `.gitignore` excludes `.env` files, dependencies, build output, and test coverage directories.
 
-## 10. Installation and Setup
+## 11. Installation and Setup
 
 ### Prerequisites
 
@@ -508,7 +529,7 @@ Open:
 6. Confirm the return after an approved borrowing.
 7. Submit a review for the completed borrowing.
 
-## 11. Testing and Quality Assurance
+## 12. Testing and Quality Assurance
 
 Testing was performed using automated backend tests and manual application/API verification.
 
@@ -563,7 +584,7 @@ Additional API testing documentation:
 
 `BorrowBox-Backend/backend/docs/API_TESTING.md`
 
-## 12. Design Decisions and Assumptions
+## 13. Design Decisions and Assumptions
 
 - Item and borrowing request operations require authentication.
 - Borrowing dates are whole days, with both start and end dates included.
@@ -574,7 +595,7 @@ Additional API testing documentation:
 - User email addresses are not exposed to other users.
 - Reviews are associated with completed borrowing requests to maintain accountability.
 
-## 13. Known Limitations and Future Improvements
+## 14. Known Limitations and Future Improvements
 
 The following improvements could make BorrowBox more suitable for production use:
 
@@ -586,7 +607,7 @@ The following improvements could make BorrowBox more suitable for production use
 6. **Session security:** Consider secure, httpOnly cookies instead of storing JWTs in localStorage, along with appropriate CSRF protections.
 7. **Time-zone handling:** Improve date validation and presentation for users in different time zones.
 
-## 14. Code0 Usage and Development Transparency
+## 15. Code0 Usage and Development Transparency
 
 Code0, a VS Code extension, was used for five repository review activities during the assessment.
 
@@ -606,7 +627,7 @@ The project implementation, code modifications, automated test execution, and fi
 
 **Screenshots of the five Code0 activities:** [CODE0_EVIDENCE](CODE0_EVIDENCE/)
 
-## 15. Project Status
+## 16. Project Status
 
 - Backend API and MongoDB Atlas connectivity verified.
 - React frontend implemented and deployed.
