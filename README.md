@@ -1,12 +1,10 @@
-﻿# BorrowBox â€“ Neighbourhood Resource Sharing Platform
+﻿# BorrowBox – Neighbourhood Resource Sharing Platform
 
 BorrowBox is a full-stack neighbourhood resource-sharing platform built using the MERN stack. It allows people to list items they rarely use and borrow items from others in their community.
 
 Instead of purchasing occasionally used products such as ladders, drills, projectors, books, and camping equipment, users can share resources with clear borrowing dates, owner approvals, return tracking, and user reviews.
 
 **Developed as a Software Developer Intern assessment project for Frigga Cloud.**
-
----
 
 ## 1. Project Overview
 
@@ -36,6 +34,7 @@ BorrowBox addresses these problems through a centralized platform that provides:
 ## 3. Key Features
 
 ### Authentication and Authorization
+
 - User registration and login.
 - Password hashing using bcryptjs.
 - JWT-based authentication.
@@ -44,6 +43,7 @@ BorrowBox addresses these problems through a centralized platform that provides:
 - Logout functionality.
 
 ### Item Management
+
 - Create, view, update, and delete item listings.
 - Add item descriptions, categories, and image URLs.
 - Manage item availability.
@@ -52,6 +52,7 @@ BorrowBox addresses these problems through a centralized platform that provides:
 - Restrict editing and deletion to item owners.
 
 ### Borrowing Workflow
+
 - Submit borrowing requests with start and end dates.
 - View sent and received requests.
 - Approve or reject requests as the item owner.
@@ -61,6 +62,7 @@ BorrowBox addresses these problems through a centralized platform that provides:
 - Allow owners to confirm item returns.
 
 ### Dashboard
+
 - Total listed items.
 - Available items.
 - Pending borrowing requests.
@@ -68,12 +70,14 @@ BorrowBox addresses these problems through a centralized platform that provides:
 - Completed returns.
 
 ### Reviews and Reputation
+
 - Submit reviews after a borrowing is completed.
 - Support ratings from 1 to 5.
 - Display user reputation using average ratings.
 - Prevent duplicate reviews for the same borrowing.
 
 ### Additional Features
+
 - Availability calendar showing approved bookings.
 - Responsive user interface.
 - Loading, error, and empty states.
@@ -96,8 +100,20 @@ BorrowBox addresses these problems through a centralized platform that provides:
 | Automated Testing | Jest |
 | API Testing | Postman |
 | Version Control | Git, GitHub |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
 
-## 5. System Architecture
+## 5. Live Application
+
+**Frontend:** https://borrowbox-uttej-xi.vercel.app/
+
+**Backend:** https://borrowbox-9181.onrender.com
+
+**GitHub Repository:** https://github.com/uttejgedela2-code/BorrowBox
+
+The frontend is deployed on Vercel, while the Express backend is deployed on Render. MongoDB Atlas is used as the cloud database.
+
+## 6. System Architecture
 
 BorrowBox follows a **layered monolithic backend architecture**. The application is organized into separate layers to maintain clear responsibilities and make the code easier to understand, test, and maintain.
 
@@ -147,46 +163,53 @@ Errors are handled centrally through error-handling middleware.
 
 ```text
 BorrowBox/
-â”‚
-â”œâ”€â”€ BorrowBox-Backend/
-â”‚   â””â”€â”€ backend/
-â”‚       â”œâ”€â”€ src/
-â”‚       â”‚   â”œâ”€â”€ config/
-â”‚       â”‚   â”œâ”€â”€ models/
-â”‚       â”‚   â”œâ”€â”€ controllers/
-â”‚       â”‚   â”œâ”€â”€ services/
-â”‚       â”‚   â”œâ”€â”€ routes/
-â”‚       â”‚   â”œâ”€â”€ middleware/
-â”‚       â”‚   â”œâ”€â”€ validators/
-â”‚       â”‚   â”œâ”€â”€ utils/
-â”‚       â”‚   â”œâ”€â”€ app.js
-â”‚       â”‚   â””â”€â”€ server.js
-â”‚       â”‚
-â”‚       â”œâ”€â”€ tests/
-â”‚       â”œâ”€â”€ docs/
-â”‚       â”œâ”€â”€ postman/
-â”‚       â”œâ”€â”€ .env.example
-â”‚       â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ BorrowBox-Frontend/
-â”‚   â””â”€â”€ frontend/
-â”‚       â”œâ”€â”€ public/
-â”‚       â”œâ”€â”€ src/
-â”‚       â”‚   â”œâ”€â”€ components/
-â”‚       â”‚   â”œâ”€â”€ pages/
-â”‚       â”‚   â”œâ”€â”€ services/
-â”‚       â”‚   â”œâ”€â”€ context/
-â”‚       â”‚   â”œâ”€â”€ hooks/
-â”‚       â”‚   â””â”€â”€ utils/
-â”‚       â”œâ”€â”€ .env.example
-â”‚       â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ README.md
-â””â”€â”€ CODE0_USAGE.md
+│
+├── BorrowBox-Backend/
+│   └── backend/
+│       ├── src/
+│       │   ├── config/
+│       │   ├── models/
+│       │   ├── controllers/
+│       │   ├── services/
+│       │   ├── routes/
+│       │   ├── middleware/
+│       │   ├── validators/
+│       │   ├── utils/
+│       │   ├── app.js
+│       │   └── server.js
+│       │
+│       ├── tests/
+│       ├── docs/
+│       ├── postman/
+│       ├── .env.example
+│       └── package.json
+│
+├── BorrowBox-Frontend/
+│   └── frontend/
+│       ├── public/
+│       ├── src/
+│       │   ├── components/
+│       │   ├── pages/
+│       │   ├── services/
+│       │   ├── context/
+│       │   ├── hooks/
+│       │   └── utils/
+│       ├── .env.example
+│       └── package.json
+│
+├── CODE0_EVIDENCE/
+│   ├── 01_Architecture_Analysis.png
+│   ├── 02_Authentication_Security.png
+│   ├── 03_API_Database_Integration.png
+│   ├── 04_Testing_QA_Review.png
+│   └── 05_Code_Quality_Review.png
+│
+├── .gitignore
+├── CODE0_USAGE.md
+└── README.md
 ```
 
-## 6. Database Design
+## 7. Database Design
 
 BorrowBox uses MongoDB Atlas as its cloud database and Mongoose for schema definition and database operations.
 
@@ -249,7 +272,7 @@ Stores feedback after completed borrowings.
 
 The schemas also define indexes to support common lookups and enforce relevant uniqueness constraints.
 
-## 7. Borrowing Request Lifecycle
+## 8. Borrowing Request Lifecycle
 
 A borrowing request follows this lifecycle:
 
@@ -274,12 +297,18 @@ An approved request represents an active borrowing until the owner confirms the 
 
 Only approved requests are considered when checking date conflicts.
 
-## 8. API Documentation
+## 9. API Documentation
 
 **Local backend base URL:**
 
 ```text
 http://localhost:5000/api
+```
+
+**Deployed backend base URL:**
+
+```text
+https://borrowbox-9181.onrender.com/api
 ```
 
 Protected endpoints require the following authorization header:
@@ -357,7 +386,7 @@ Error response:
 
 The API uses appropriate HTTP status codes, including 200, 201, 400, 401, 403, 404, 409, and 500.
 
-## 9. Environment Configuration
+## 10. Environment Configuration
 
 The application uses environment variables to keep configuration and sensitive credentials outside the source code.
 
@@ -386,7 +415,7 @@ Use the corresponding `.env.example` files as templates.
 
 **Security:** Real environment files and credentials must never be committed to GitHub. The repository's `.gitignore` excludes `.env` files, dependencies, build output, and test coverage directories.
 
-## 10. Installation and Setup
+## 11. Installation and Setup
 
 ### Prerequisites
 
@@ -396,8 +425,6 @@ Use the corresponding `.env.example` files as templates.
 - Git.
 
 ### Step 1: Clone the repository
-
-Replace the placeholder with the actual public GitHub repository URL after creating the repository.
 
 ```bash
 git clone https://github.com/uttejgedela2-code/BorrowBox.git
@@ -425,7 +452,7 @@ The backend runs at:
 http://localhost:5000
 ```
 
-Health endpoint:
+Health endpoint, if enabled:
 
 ```text
 http://localhost:5000/api/health
@@ -468,7 +495,7 @@ http://localhost:5173
 6. Confirm the return after an approved borrowing.
 7. Submit a review for the completed borrowing.
 
-## 11. Testing and Quality Assurance
+## 12. Testing and Quality Assurance
 
 Testing was performed using automated backend tests and manual application/API verification.
 
@@ -476,7 +503,7 @@ Testing was performed using automated backend tests and manual application/API v
 
 The backend test suite uses Jest.
 
-**Latest recorded test results:**
+**Recorded test results:**
 
 | Metric | Result |
 |---|---:|
@@ -510,7 +537,8 @@ The following application workflows were also tested:
 - Return confirmation.
 - Review submission and rating.
 - MongoDB Atlas connectivity.
-- Frontend and backend local execution.
+- Frontend and backend execution.
+- Responsive behaviour on desktop and mobile devices.
 
 ### Postman API Collection
 
@@ -526,13 +554,13 @@ Additional API testing documentation:
 BorrowBox-Backend/backend/docs/API_TESTING.md
 ```
 
-The collection covers authentication, item operations, authorization, borrowing workflows, date conflicts, returns, reviews, and dashboard APIs.
+## 13. Screenshots and Demo
 
-## 12. Screenshots and Demo
+The live application can be accessed here:
 
-Application screenshots should be added to `docs/screenshots/` before submission.
+**https://borrowbox-uttej-xi.vercel.app/**
 
-Recommended screenshots:
+Recommended screenshots for the project documentation:
 
 | Screen | Suggested filename |
 |---|---|
@@ -542,9 +570,9 @@ Recommended screenshots:
 | Item details and availability calendar | `item-detail.png` |
 | Borrowing requests | `requests.png` |
 
-A short demonstration video should show the complete workflow from registration and item listing to borrowing approval, return confirmation, and review submission.
+A short demonstration video can show the complete workflow from registration and item listing to borrowing approval, return confirmation, and review submission.
 
-## 13. Design Decisions and Assumptions
+## 14. Design Decisions and Assumptions
 
 - Only the home, login, and registration pages are public.
 - Item and borrowing request operations require authentication.
@@ -556,7 +584,7 @@ A short demonstration video should show the complete workflow from registration 
 - User email addresses are not exposed to other users.
 - Reviews are associated with completed borrowing requests to maintain accountability.
 
-## 14. Known Limitations and Future Improvements
+## 15. Known Limitations and Future Improvements
 
 The following improvements could make BorrowBox more suitable for production use:
 
@@ -568,23 +596,37 @@ The following improvements could make BorrowBox more suitable for production use
 6. **Session security:** Consider secure, httpOnly cookies instead of storing JWTs in localStorage, along with appropriate CSRF protections.
 7. **Time-zone handling:** Improve date validation and presentation for users in different time zones.
 
-## 15. CodeZero Usage and Development Transparency
+## 16. Code0 Usage and Development Transparency
 
-CodeZero was installed and an attempt was made to use it for repository analysis. However, no CodeZero-assisted coding task was successfully completed during this assessment.
+Code0, a VS Code extension, was used for five repository review activities during the assessment.
 
-Therefore, no implementation changes or test results are attributed to CodeZero. The project implementation, testing, and verification described in this README are based on the work completed and independently checked during development.
+The activities included:
 
-## 16. Project Status
+1. Application architecture analysis.
+2. Authentication and security review.
+3. API and MongoDB integration review.
+4. Testing and quality assurance review.
+5. Code quality and maintainability review.
 
-The core BorrowBox application has been implemented and tested locally.
+Code0 helped provide an additional perspective on the project structure and implementation. Its observations were treated as recommendations and independently checked against the project where applicable.
+
+The project implementation, code modifications, automated test execution, and final functional verification were performed independently. No code changes or test results are claimed as having been generated by Code0.
+
+Supporting documentation: [CODE0_USAGE.md](CODE0_USAGE.md)
+
+Screenshots of the five activities: [CODE0_EVIDENCE](CODE0_EVIDENCE/)
+
+## 17. Project Status
 
 - Backend API and MongoDB Atlas connectivity verified.
-- React frontend runs locally.
+- React frontend implemented and deployed.
 - Main lending and borrowing workflows manually verified.
 - 144 automated backend tests passed across 10 test suites.
 - Test coverage generated and reviewed.
-- Production deployment, final screenshots, and demo video remain submission tasks.
+- Frontend production build verified.
+- Application deployed using Vercel and Render.
+- Desktop and mobile responsiveness checked.
 
 ---
 
-**BorrowBox â€“ Share more. Buy less. Build a stronger neighbourhood.**
+**BorrowBox – Share more. Buy less. Build a stronger neighbourhood.**
